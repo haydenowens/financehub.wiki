@@ -1,5 +1,7 @@
 The world of foreign exchange markets offers countless opportunities for investors to diversify their portfolios, and one currency that has garnered significant attention is the Iraqi dinar. While it may not be as widely traded as the U.S. dollar or the euro, recent developments in Iraq's political and economic landscape have sparked renewed interest in the dinar. Understanding the current situation and the potential for growth in Iraq can help investors decide whether this currency could be a profitable addition to their holdings.
 
+![iraqi dinar news](https://www.rudaw.net/s3/rudaw.net/ContentFiles/751619Image1.jpg?version=5534145)
+
 ## Iraq's Growing Economy and Stability
 While Iraq has historically depended on oil exports, Iraq has been diversifying recently. The government has made concerted efforts to reduce its reliance on crude oil revenue, seeking to develop other sectors, including agriculture, manufacturing, and services. These efforts have begun to show positive results as the country works to rebuild and modernise its infrastructure after years of conflict.
 
